@@ -7,7 +7,7 @@ transition: zoom
 - These analytical engines and modern computers have something in common: use state machines
 - Ice Breaker Exercise on Finite Automata from CS Unplugged
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Turnstile_state_machine_colored.svg/1920px-Turnstile_state_machine_colored.svg.png" width="40%" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Turnstile_state_machine_colored.svg" width="40%" style="max-width:100%; max-height:80vh;" />
 
 <!-- asides: They'll be hidden in your presentation, but you can see them if you open the speaker notes window (hit 's' on your keyboard). 
 https://raw.githubusercontent.com/tasmo/reveal-jekyll/gh-pages/_posts/2014-1-3-anfang.md

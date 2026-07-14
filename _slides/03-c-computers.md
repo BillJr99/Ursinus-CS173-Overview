@@ -15,7 +15,7 @@ transition: zoom
         </span> 
         <span class="image">
             <!-- Ada Lovelace - Public Domain -->
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Lovelace_portrait.jpg/800px-Ada_Lovelace_portrait.jpg" width="20%" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg" width="20%" style="max-width:100%; max-height:80vh;" />
         </span>
     </p>
 </div>

@@ -6,7 +6,7 @@ transition: zoom
 
 - Melba Roy Mouton
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Melba_Roy_-_Female_Computer_-_GPN-2000-001647.jpg/800px-Melba_Roy_-_Female_Computer_-_GPN-2000-001647.jpg" width="20%" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Melba_Roy_-_Female_Computer_-_GPN-2000-001647.jpg" width="20%" style="max-width:100%; max-height:80vh;" />
 
 <p class="fragment">
 Head of the NASA "Computers" (mathematicians)
